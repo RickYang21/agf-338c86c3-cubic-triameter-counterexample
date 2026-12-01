@@ -1,0 +1,30 @@
+== 14-vertex counterexample (one middle block)
+k=1: n=14 triameter=17 bound=16 violates=True excess=1 witness=(2, 3, 11)
+== K4 chain family, 4k+10 vertices; claim tr = 6k+11, excess k
+k=1: n=14 triameter=17 bound=16 violates=True excess=1 witness=(2, 3, 11)
+k=2: n=18 triameter=23 bound=21 violates=True excess=2 witness=(2, 3, 15)
+k=3: n=22 triameter=29 bound=26 violates=True excess=3 witness=(2, 3, 19)
+k=4: n=26 triameter=35 bound=31 violates=True excess=4 witness=(2, 3, 23)
+k=5: n=30 triameter=41 bound=36 violates=True excess=5 witness=(2, 3, 27)
+k=6: n=34 triameter=47 bound=41 violates=True excess=6 witness=(2, 3, 31)
+== planar triangle-free family; claim n=6k+18, tr=8k+15
+k=1: n=24 triameter=23 bound=57/2 violates=False excess=-11/2 witness=(0, 7, 21)
+   claimed n=24, claimed tr=23, claimed excess=-11/2
+k=2: n=30 triameter=31 bound=36 violates=False excess=-5 witness=(0, 7, 27)
+   claimed n=30, claimed tr=31, claimed excess=-5
+k=3: n=36 triameter=39 bound=87/2 violates=False excess=-9/2 witness=(0, 7, 33)
+   claimed n=36, claimed tr=39, claimed excess=-9/2
+k=12: n=90 triameter=111 bound=111 violates=False excess=0 witness=(0, 7, 87)
+   claimed n=90, claimed tr=111, claimed excess=0
+k=13: n=96 triameter=119 bound=237/2 violates=True excess=1/2 witness=(0, 7, 93)
+   claimed n=96, claimed tr=119, claimed excess=1/2
+k=14: n=102 triameter=127 bound=126 violates=True excess=1 witness=(0, 7, 99)
+   claimed n=102, claimed tr=127, claimed excess=1
+== census
+census n=4: 1 connected cubic graphs, 0 violate the bound []
+census n=6: 2 connected cubic graphs, 0 violate the bound []
+census n=8: 5 connected cubic graphs, 0 violate the bound []
+census n=10: 19 connected cubic graphs, 0 violate the bound []
+census n=12: 85 connected cubic graphs, 0 violate the bound []
+census n=14: 509 connected cubic graphs, 1 violate the bound ['M??E@_Kof?EGF?BG?']
+census total connected cubic graphs, n<=14: 621

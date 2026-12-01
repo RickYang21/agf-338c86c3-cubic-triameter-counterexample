@@ -1,0 +1,13 @@
+{
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "title": "A cubic graph exceeds the proposed triameter bound",
+  "creators": [{"name": "Yang, Rick", "affiliation": "University of California, Berkeley"}],
+  "description": "The AutoGraphForge catalogue lists the conjecture (entry 338c86c3) that every nontrivial cubic graph satisfies triameter(G) <= (5/2)H(G) - 3/2, where H is the harmonic index. A connected cubic graph on 14 vertices has triameter 17 while the bound is 16. Chaining copies of a small block gives an infinite family whose excess grows linearly, and a second family is planar and triangle-free. An exhaustive census of connected cubic graphs through order 14 shows that the 14-vertex graph is the only violation up to that order.",
+  "keywords": ["triameter", "harmonic index", "cubic graphs", "counterexample", "AutoGraphForge", "automated conjecturing"],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "related_identifiers": [
+    {"identifier": "10.48550/arXiv.2609.03478", "relation": "references", "scheme": "doi"}
+  ]
+}
