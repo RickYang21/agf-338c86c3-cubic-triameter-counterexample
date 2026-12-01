@@ -10,6 +10,8 @@ only violator among connected cubic graphs of order at most 14.
 
 Note: [`note/note.pdf`](note/note.pdf) (source `note/note.tex`).
 
+**Reported upstream:** https://github.com/JanPastorek/AutoGraphForge/issues/12 (opened 2026-12-01 04:37 UTC).
+
 **Priority.** No earlier refutation was found in the sources listed in [`SEARCH_LOG.md`](SEARCH_LOG.md); the search was not exhaustive.
 
 ## Reproduce
