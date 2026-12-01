@@ -1,5 +1,7 @@
 # A cubic graph exceeds the proposed triameter bound
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24706266.svg)](https://doi.org/10.5281/zenodo.24706266)
+
 **Result.** A connected cubic graph on 14 vertices has triameter 17, while AutoGraphForge catalogue entry
 `338c86c3` (line 2424 of `results/survivors_by_touch.txt`, https://github.com/JanPastorek/AutoGraphForge)
 requires `triameter(G) <= (5/2)·H(G) − 3/2 = 16`. An infinite family (excess `k` on `4k+10` vertices) and a
@@ -26,7 +28,7 @@ census total connected cubic graphs, n<=14: 621
 ```
 
 ## How to cite
-Yang, R. (2026). *A cubic graph exceeds the proposed triameter bound.* Zenodo. DOI to be added after the first release.
+Yang, R. (2026). *A cubic graph exceeds the proposed triameter bound.* Zenodo. https://doi.org/10.5281/zenodo.24706266
 
 ## AI disclosure
 The construction and proof were developed with the assistance of ChatGPT. The verification program and census code were written by Claude (Anthropic). The author reviewed the argument, reproduced the computations independently, and takes responsibility for the content.
