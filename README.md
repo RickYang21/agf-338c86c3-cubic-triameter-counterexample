@@ -29,9 +29,7 @@ census total connected cubic graphs, n<=14: 621
 Yang, R. (2026). *A cubic graph exceeds the proposed triameter bound.* Zenodo. DOI to be added after the first release.
 
 ## AI disclosure
-The construction and proof were developed with the assistance of ChatGPT. The verification program and census were written and run
-with the assistance of Claude Code (Anthropic). The author reviewed the argument and reproduced the computations independently,
-and takes responsibility for the content.
+The construction and proof were developed with the assistance of ChatGPT. The verification program and census code were written by Claude (Anthropic). The author reviewed the argument, reproduced the computations independently, and takes responsibility for the content.
 
 ## Licenses
 Note: CC BY 4.0 (`LICENSE`). Code: MIT (`LICENSE-CODE`).
